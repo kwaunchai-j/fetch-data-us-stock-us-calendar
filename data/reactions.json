@@ -96,5 +96,27 @@
     "s": "Yahoo"
    }
   ]
+ },
+ "CRM:2026-12-02": {
+  "close": 182.88,
+  "pct": -4.9332,
+  "session": "2026-12-03",
+  "news": [
+   {
+    "h": "Are encryption concerns a real threat or premature fear-mongering?",
+    "u": "https://finnhub.io/api/news?id=3f1299fda8c18cc0f5657e0985383fb709c3c748bda1f5a1a38cab247b9fcf05",
+    "s": "Yahoo"
+   },
+   {
+    "h": "Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)",
+    "u": "https://finnhub.io/api/news?id=2977ed3ca6a4bdac8641e70de9000a3775824ea23dead1126fc8b04b46f2ce0a",
+    "s": "Yahoo"
+   },
+   {
+    "h": "Salesforce: 3 Key Takeaways for Long-Term Investors",
+    "u": "https://finnhub.io/api/news?id=177684b9a0b39bdf76ed41557fb798b3ef8e42f2d9af8e23b52d76cd934577bb",
+    "s": "Yahoo"
+   }
+  ]
  }
 }
