@@ -133,5 +133,27 @@
   "close": 1048.88,
   "pct": -1.6355,
   "session": "2026-12-11"
+ },
+ "ORCL:2026-12-14": {
+  "close": 108.32,
+  "pct": 9.858,
+  "session": "2026-12-15",
+  "news": [
+   {
+    "h": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+    "u": "https://finnhub.io/api/news?id=4e50a3854525852f785e688267481debdd14758c34f2f428e50ac2e0b53159c5",
+    "s": "Yahoo"
+   },
+   {
+    "h": "Oracle Assures Investors Its Borrowing Days Are Over",
+    "u": "https://finnhub.io/api/news?id=b5ff851bdbaeffad7ef361f3cf74a89f8c3da13efd6b597e2dc9c14641e9713e",
+    "s": "Yahoo"
+   },
+   {
+    "h": "Oracle Jumps 10% On Earnings",
+    "u": "https://finnhub.io/api/news?id=f99ab3592cc83f17ad241041cd4ea261d85165464bfe819caac412bcfec79304",
+    "s": "SeekingAlpha"
+   }
+  ]
  }
 }
