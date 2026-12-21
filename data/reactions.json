@@ -160,5 +160,27 @@
   "close": 34.01,
   "pct": 1.2504,
   "session": "2026-12-17"
+ },
+ "MU:2026-12-17": {
+  "close": 806.37,
+  "pct": -6.2153,
+  "session": "2026-12-18",
+  "news": [
+   {
+    "h": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
+    "u": "https://finnhub.io/api/news?id=9914dc33a28a394cc5d84a04b11ebd0d619e8a0034dad78cbf3b8559a5f2f52a",
+    "s": "Yahoo"
+   },
+   {
+    "h": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst",
+    "u": "https://finnhub.io/api/news?id=e57c3180784331e5fb880ad19d12fb2c8a957d44872a25df586109eee492fe23",
+    "s": "Yahoo"
+   },
+   {
+    "h": "Wells Fargo's blunt Micron call didn't take long to land",
+    "u": "https://finnhub.io/api/news?id=bfa57b6af4999f343c5f4e9fdc1049497c797593d3e0beffa61298c7125ba1e1",
+    "s": "Yahoo"
+   }
+  ]
  }
 }
