@@ -8,8 +8,64 @@ X-WR-TIMEZONE:Asia/Bangkok
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:BA:2027-01-25@us-stock-calendar
+DTSTAMP:20261222T040421Z
+DTSTART:20270125T210500Z
+DTEND:20270125T213500Z
+TRANSP:TRANSPARENT
+SUMMARY:🟡 BA ประกาศงบ
+DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
+ นาดใหญ่ มีผลต่อกลุ่มอุตส
+ าหกรรม\nBoeing (BA) — ไตรมาส Q4/2026\nเว
+ ลา: หลังตลาดปิด (AMC)\nEPS คาด: -0.8553\
+ nรายได้คาด: $26.26B
+URL:https://finance.yahoo.com/quote/BA
+END:VEVENT
+BEGIN:VEVENT
+UID:TXN:2027-01-25@us-stock-calendar
+DTSTAMP:20261222T040421Z
+DTSTART:20270125T210500Z
+DTEND:20270125T213500Z
+TRANSP:TRANSPARENT
+SUMMARY:🟡 TXN ประกาศงบ
+DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
+ นาดใหญ่ มีผลต่อกลุ่มอุตส
+ าหกรรม\nTexas Instruments (TXN) — ไตรมาส Q4/20
+ 26\nเวลา: หลังตลาดปิด (AMC)\nEPS คาด
+ : 2.6508\nรายได้คาด: $6.11B
+URL:https://finance.yahoo.com/quote/TXN
+END:VEVENT
+BEGIN:VEVENT
+UID:UNH:2027-01-25@us-stock-calendar
+DTSTAMP:20261222T040421Z
+DTSTART:20270125T210500Z
+DTEND:20270125T213500Z
+TRANSP:TRANSPARENT
+SUMMARY:🟡 UNH ประกาศงบ
+DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
+ นาดใหญ่ มีผลต่อกลุ่มอุตส
+ าหกรรม\nUnitedHealth Group (UNH) — ไตรมาส Q4/2
+ 026\nเวลา: หลังตลาดปิด (AMC)\nEPS คา
+ ด: 2.4207\nรายได้คาด: $113.96B
+URL:https://finance.yahoo.com/quote/UNH
+END:VEVENT
+BEGIN:VEVENT
+UID:NFLX:2027-01-21@us-stock-calendar
+DTSTAMP:20261222T040421Z
+DTSTART:20270121T210500Z
+DTEND:20270121T213500Z
+TRANSP:TRANSPARENT
+SUMMARY:🟡 NFLX ประกาศงบ
+DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
+ นาดใหญ่ มีผลต่อกลุ่มอุตส
+ าหกรรม\nNetflix (NFLX) — ไตรมาส Q4/2026\nเ
+ วลา: หลังตลาดปิด (AMC)\nEPS คาด: 0.689
+ 9\nรายได้คาด: $13.71B
+URL:https://finance.yahoo.com/quote/NFLX
+END:VEVENT
+BEGIN:VEVENT
 UID:INTC:2027-01-20@us-stock-calendar
-DTSTAMP:20261221T022923Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270120T210500Z
 DTEND:20270120T213500Z
 TRANSP:TRANSPARENT
@@ -23,7 +79,7 @@ URL:https://finance.yahoo.com/quote/INTC
 END:VEVENT
 BEGIN:VEVENT
 UID:PG:2027-01-20@us-stock-calendar
-DTSTAMP:20261221T022923Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270120T120000Z
 DTEND:20270120T123000Z
 TRANSP:TRANSPARENT
@@ -32,26 +88,12 @@ DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
  นาดใหญ่ มีผลต่อกลุ่มอุตส
  าหกรรม\nProcter & Gamble (PG) — ไตรมาส Q2/2027
  \nเวลา: ก่อนตลาดเปิด (BMO)\nEPS คา
- ด: 1.8655\nรายได้คาด: $23.53B
+ ด: 1.8681\nรายได้คาด: $23.57B
 URL:https://finance.yahoo.com/quote/PG
 END:VEVENT
 BEGIN:VEVENT
-UID:NFLX:2027-01-18@us-stock-calendar
-DTSTAMP:20261221T022923Z
-DTSTART:20270118T210500Z
-DTEND:20270118T213500Z
-TRANSP:TRANSPARENT
-SUMMARY:🟡 NFLX ประกาศงบ
-DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
- นาดใหญ่ มีผลต่อกลุ่มอุตส
- าหกรรม\nNetflix (NFLX) — ไตรมาส Q4/2026\nเ
- วลา: หลังตลาดปิด (AMC)\nEPS คาด: 0.689
- 9\nรายได้คาด: $13.71B
-URL:https://finance.yahoo.com/quote/NFLX
-END:VEVENT
-BEGIN:VEVENT
 UID:BAC:2027-01-15@us-stock-calendar
-DTSTAMP:20261221T022923Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270115T120000Z
 DTEND:20270115T123000Z
 TRANSP:TRANSPARENT
@@ -60,12 +102,12 @@ DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
  นาดใหญ่ มีผลต่อกลุ่มอุตส
  าหกรรม\nBank of America (BAC) — ไตรมาส Q4/2026
  \nเวลา: ก่อนตลาดเปิด (BMO)\nEPS คา
- ด: 1.122\nรายได้คาด: $30.77B
+ ด: 1.0998\nรายได้คาด: $30.65B
 URL:https://finance.yahoo.com/quote/BAC
 END:VEVENT
 BEGIN:VEVENT
 UID:JPM:2027-01-14@us-stock-calendar
-DTSTAMP:20261221T022923Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270114T210500Z
 DTEND:20270114T213500Z
 TRANSP:TRANSPARENT
@@ -74,12 +116,12 @@ DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
  นาดใหญ่ มีผลต่อกลุ่มอุตส
  าหกรรม\nJPMorgan Chase (JPM) — ไตรมาส Q4/2026\
  nเวลา: หลังตลาดปิด (AMC)\nEPS คาด: 5
- .873\nรายได้คาด: $51.74B
+ .8682\nรายได้คาด: $51.73B
 URL:https://finance.yahoo.com/quote/JPM
 END:VEVENT
 BEGIN:VEVENT
 UID:WFC:2027-01-14@us-stock-calendar
-DTSTAMP:20261221T022923Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270114T210500Z
 DTEND:20270114T213500Z
 TRANSP:TRANSPARENT
@@ -88,21 +130,21 @@ DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
  นาดใหญ่ มีผลต่อกลุ่มอุตส
  าหกรรม\nWells Fargo (WFC) — ไตรมาส Q4/2026\n
  เวลา: หลังตลาดปิด (AMC)\nEPS คาด: 1.
- 8741\nรายได้คาด: $22.58B
+ 8734\nรายได้คาด: $22.59B
 URL:https://finance.yahoo.com/quote/WFC
 END:VEVENT
 BEGIN:VEVENT
 UID:MU:2026-12-17@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261217T210500Z
 DTEND:20261217T213500Z
 TRANSP:TRANSPARENT
-SUMMARY:🔴 MU ✅ Beat +1.4% | 🔻-6.22%
+SUMMARY:🔴 MU ✅ Beat +1.1% | 🔻-6.22%
 DESCRIPTION:ผลกระทบ: 🔴 สูง — หุ้นขย
  ับจริง -6.22% หลังประกาศงบ\nMicron T
  echnology (MU) — ไตรมาส Q1/2027\nเวลา: หลั
- งตลาดปิด (AMC)\nEPS คาด: 39.3884 | จริง: 3
- 9.93\nรายได้คาด: $63.85B | จริง: $63.61B\nร
+ งตลาดปิด (AMC)\nEPS คาด: 39.4917 | จริง: 3
+ 9.93\nรายได้คาด: $63.98B | จริง: $63.61B\nร
  าคาปิดวันตอบสนองงบ (2026-12-18): $80
  6.37 (-6.22%)\n📰 Not Good: China’s Cloud Giants Reportedly Want to 
  Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test 
@@ -116,23 +158,23 @@ DESCRIPTION:ผลกระทบ: 🔴 สูง — หุ้นขย
 URL:https://finance.yahoo.com/quote/MU
 END:VEVENT
 BEGIN:VEVENT
-UID:NKE:2026-12-16@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART:20261216T210500Z
-DTEND:20261216T213500Z
+UID:NKE:2026-12-17@us-stock-calendar
+DTSTAMP:20261222T040421Z
+DTSTART:20261217T210500Z
+DTEND:20261217T213500Z
 TRANSP:TRANSPARENT
-SUMMARY:🟢 NKE ประกาศงบ | 🚀+1.25%
-DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — หุ้นขย
- ับจริง +1.25% หลังประกาศงบ\nNike\, I
- nc. (NKE) — ไตรมาส Q2/2027\nเวลา: หลังต
- ลาดปิด (AMC)\nEPS คาด: 0.3852\nรายได้ค
- าด: $11.21B\nราคาปิดวันตอบสนองง
- บ (2026-12-17): $34.01 (+1.25%)
+SUMMARY:🟡 NKE ❌ Miss -3.5%
+DESCRIPTION:ผลกระทบ: 🟡 กลาง — หุ้นข
+ นาดใหญ่ มีผลต่อกลุ่มอุตส
+ าหกรรม\nNike\, Inc. (NKE) — ไตรมาส Q2/2027\n
+ เวลา: หลังตลาดปิด (AMC)\nEPS คาด: 0.
+ 3835 | จริง: 0.37\nรายได้คาด: $11.21B | จร
+ ิง: $11.02B
 URL:https://finance.yahoo.com/quote/NKE
 END:VEVENT
 BEGIN:VEVENT
 UID:ORCL:2026-12-14@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261214T210500Z
 DTEND:20261214T213500Z
 TRANSP:TRANSPARENT
@@ -154,53 +196,22 @@ DESCRIPTION:ผลกระทบ: 🔴 สูง — หุ้นขย
 URL:https://finance.yahoo.com/quote/ORCL
 END:VEVENT
 BEGIN:VEVENT
-UID:COST:2026-12-10@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART:20261210T210500Z
-DTEND:20261210T213500Z
+UID:sp500-daily:2026-12-15@us-stock-calendar
+DTSTAMP:20261222T040421Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
-SUMMARY:🟢 COST ❌ Miss -2.4% | 🔻-1.64%
-DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — หุ้นขย
- ับจริง -1.64% หลังประกาศงบ\nCostco (
- COST) — ไตรมาส Q1/2027\nเวลา: หลังตล
- าดปิด (AMC)\nEPS คาด: 5.0521 | จริง: 4.93\nร
- ายได้คาด: $76.54B | จริง: $75.77B\nราคา
- ปิดวันตอบสนองงบ (2026-12-11): $1048.88 (-1
- .64%)
-URL:https://finance.yahoo.com/quote/COST
-END:VEVENT
-BEGIN:VEVENT
-UID:sp500-daily:2026-12-10@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-TRANSP:TRANSPARENT
-SUMMARY:🟢 งบ S&P 500 (1 บ.): CIEN
+SUMMARY:🟢 งบ S&P 500 (1 บ.): NDSN
 DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  ขนาดกลาง ผลกระทบเฉพาะตัว\n
  บริษัทใน S&P 500 ที่ประกาศงบวั
  นนี้ 1 ราย (เรียงตามรายได้ค
- าด)\n\n— ก่อนตลาดเปิด (BMO) —\nCIEN Cien
- a | EPS คาด 2.1299 ❌ Miss -11.3%\n
-END:VEVENT
-BEGIN:VEVENT
-UID:sp500-daily:2026-12-15@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-TRANSP:TRANSPARENT
-SUMMARY:🟢 งบ S&P 500 (2 บ.): GIS\, NDSN
-DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
- ขนาดกลาง ผลกระทบเฉพาะตัว\n
- บริษัทใน S&P 500 ที่ประกาศงบวั
- นนี้ 2 ราย (เรียงตามรายได้ค
  าด)\n\n— หลังตลาดปิด (AMC) —\nNDSN Nordson
-  Corporation | EPS คาด 3.5324 ➖ In-line -0.4%\n\n— ไม่
- ระบุเวลา —\nGIS General Mills | EPS คาด 0.9441\n
+  Corporation | EPS คาด 3.5324 ➖ In-line -0.4%\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2026-12-16@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -211,28 +222,29 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  นนี้ 2 ราย (เรียงตามรายได้ค
  าด)\n\n— ก่อนตลาดเปิด (BMO) —\nJBL Jabil
   | EPS คาด 4.0907 ✅ Beat +21.3%\n\n— หลังตลาด
- ปิด (AMC) —\nLEN Lennar | EPS คาด 1.4935 ❌ Miss -47.1%\n
+ ปิด (AMC) —\nLEN Lennar | EPS คาด 1.4882 ❌ Miss -49.6%\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2026-12-17@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
-SUMMARY:🟢 งบ S&P 500 (4 บ.): ACN\, CTAS\, PAYX\, FDS
+SUMMARY:🟢 งบ S&P 500 (5 บ.): ACN\, GIS\, CTAS\, PAYX\, FDS
 DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  ขนาดกลาง ผลกระทบเฉพาะตัว\n
  บริษัทใน S&P 500 ที่ประกาศงบวั
- นนี้ 4 ราย (เรียงตามรายได้ค
+ นนี้ 5 ราย (เรียงตามรายได้ค
  าด)\n\n— ก่อนตลาดเปิด (BMO) —\nACN Accen
- ture | EPS คาด 3.9838 ✅ Beat +1.9%\nCTAS Cintas | EPS คาด 
- 1.3942 ✅ Beat +1.1%\nFDS FactSet | EPS คาด 5.0447 ✅ Beat +4.1%
- \n\n— ไม่ระบุเวลา —\nPAYX Paychex | EPS คา
- ด 1.2992\n
+ ture | EPS คาด 3.9771 ✅ Beat +2.1%\nGIS General Mills | EPS ค
+ าด 0.9444 ✅ Beat +12.2%\nCTAS Cintas | EPS คาด 1.3942 ✅ Be
+ at +1.1%\nFDS FactSet | EPS คาด 5.0444 ✅ Beat +4.1%\n\n— ไ
+ ม่ระบุเวลา —\nPAYX Paychex | EPS คาด 1.2986\
+ n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2026-12-18@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -242,12 +254,12 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  บริษัทใน S&P 500 ที่ประกาศงบวั
  นนี้ 2 ราย (เรียงตามรายได้ค
  าด)\n\n— ก่อนตลาดเปิด (BMO) —\nCCL Carni
- val Corporation | EPS คาด 0.224 ✅ Beat +7.1%\nDRI Darden Restaur
- ants | EPS คาด 2.283 ❌ Miss -3.2%\n
+ val Corporation | EPS คาด 0.2245 ✅ Beat +6.9%\nDRI Darden Restau
+ rants | EPS คาด 2.2845 ❌ Miss -3.3%\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-05@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -257,11 +269,11 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  บริษัทใน S&P 500 ที่ประกาศงบวั
  นนี้ 1 ราย (เรียงตามรายได้ค
  าด)\n\n— ก่อนตลาดเปิด (BMO) —\nSTZ Const
- ellation Brands | EPS คาด 2.7479\n
+ ellation Brands | EPS คาด 2.7476\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-11@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -271,12 +283,12 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  บริษัทใน S&P 500 ที่ประกาศงบวั
  นนี้ 2 ราย (เรียงตามรายได้ค
  าด)\n\n— หลังตลาดปิด (AMC) —\nDAL Delta Ai
- r Lines | EPS คาด 1.437\n\n— ไม่ระบุเวลา 
- —\nBNY BNY Mellon | EPS คาด 2.3667\n
+ r Lines | EPS คาด 1.418\n\n— ไม่ระบุเวลา 
+ —\nBNY BNY Mellon | EPS คาด 2.3689\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-13@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
@@ -287,11 +299,11 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  นนี้ 2 ราย (เรียงตามรายได้ค
  าด)\n\n— หลังตลาดปิด (AMC) —\nJBHT J.B. Hu
  nt | EPS คาด 2.0775\n\n— ไม่ระบุเวลา —\n
- BLK BlackRock | EPS คาด 15.6514\n
+ BLK BlackRock | EPS คาด 15.4501\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-14@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
@@ -301,12 +313,12 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  บริษัทใน S&P 500 ที่ประกาศงบวั
  นนี้ 2 ราย (เรียงตามรายได้ค
  าด)\n\n— ก่อนตลาดเปิด (BMO) —\nMS Morgan
-  Stanley | EPS คาด 3.0237\n\n— หลังตลาดปิด
-  (AMC) —\nC Citigroup | EPS คาด 2.3852\n
+  Stanley | EPS คาด 2.9263\n\n— หลังตลาดปิด
+  (AMC) —\nC Citigroup | EPS คาด 2.303\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-15@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -317,12 +329,12 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  นนี้ 3 ราย (เรียงตามรายได้ค
  าด)\n\n— ก่อนตลาดเปิด (BMO) —\nCFG Citiz
  ens Financial Group | EPS คาด 1.4956\n\n— หลังตลา
- ดปิด (AMC) —\nUSB U.S. Bancorp | EPS คาด 1.4229\nSTT Sta
- te Street Corporation | EPS คาด 3.6546\n
+ ดปิด (AMC) —\nUSB U.S. Bancorp | EPS คาด 1.4205\nSTT Sta
+ te Street Corporation | EPS คาด 3.6508\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-18@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -332,70 +344,69 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  บริษัทใน S&P 500 ที่ประกาศงบวั
  นนี้ 5 ราย (เรียงตามรายได้ค
  าด)\n\n— ก่อนตลาดเปิด (BMO) —\nPNC PNC F
- inancial Services | EPS คาด 5.0942\n\n— หลังตลาด
- ปิด (AMC) —\nUAL United Airlines Holdings | EPS คาด 1.2682
- \nMMM 3M | EPS คาด 2.048\nIBKR Interactive Brokers | EPS คาด
-  0.7446\n\n— ไม่ระบุเวลา —\nDHI D. R. Horton |
-  EPS คาด 1.312\n
+ inancial Services | EPS คาด 5.0891\n\n— หลังตลาด
+ ปิด (AMC) —\nUAL United Airlines Holdings | EPS คาด 1.2902
+ \nMMM 3M | EPS คาด 2.0499\nIBKR Interactive Brokers | EPS คา
+ ด 0.7429\n\n— ไม่ระบุเวลา —\nDHI D. R. Horto
+ n | EPS คาด 1.3035\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-19@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 TRANSP:TRANSPARENT
-SUMMARY:🟢 งบ S&P 500 (9 บ.): TRV\, SCHW\, HAL\, TEL\, KMI\, FITB
+SUMMARY:🟢 งบ S&P 500 (7 บ.): TRV\, SCHW\, HAL\, TEL\, FITB\, MTB
 DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  ขนาดกลาง ผลกระทบเฉพาะตัว\n
  บริษัทใน S&P 500 ที่ประกาศงบวั
- นนี้ 9 ราย (เรียงตามรายได้ค
+ นนี้ 7 ราย (เรียงตามรายได้ค
  าด)\n\n— ก่อนตลาดเปิด (BMO) —\nSCHW Char
- les Schwab Corporation | EPS คาด 1.7457\n\n— หลังตล
+ les Schwab Corporation | EPS คาด 1.7363\n\n— หลังตล
  าดปิด (AMC) —\nTRV Travelers Companies (The) | EPS คาด
-  9.9915\nHAL Halliburton | EPS คาด 0.6383\nKMI Kinder Morgan | EPS
-  คาด 0.3805\nFITB Fifth Third Bancorp | EPS คาด 1.2412\nMTB 
- M&T Bank | EPS คาด 5.0305\nFAST Fastenal | EPS คาด 0.3112\nP
- LD Prologis | EPS คาด 0.7642\n\n— ไม่ระบุเวล
- า —\nTEL TE Connectivity | EPS คาด 3.3401\n
+  10.0146\nHAL Halliburton | EPS คาด 0.6387\nFITB Fifth Third Banco
+ rp | EPS คาด 1.2473\nMTB M&T Bank | EPS คาด 5.0305\nFAST Fas
+ tenal | EPS คาด 0.3112\n\n— ไม่ระบุเวลา 
+ —\nTEL TE Connectivity | EPS คาด 3.3457\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-20@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 TRANSP:TRANSPARENT
-SUMMARY:🟢 งบ S&P 500 (10 บ.): COF\, GE\, ABT\, FCX\, TFC\, CSX
+SUMMARY:🟢 งบ S&P 500 (11 บ.): COF\, GE\, ABT\, FCX\, TFC\, KMI
 DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  ขนาดกลาง ผลกระทบเฉพาะตัว\n
  บริษัทใน S&P 500 ที่ประกาศงบวั
- นนี้ 10 ราย (เรียงตามรายได้ค
+ นนี้ 11 ราย (เรียงตามรายได้ค
  าด)\n\n— หลังตลาดปิด (AMC) —\nCOF Capital 
- One | EPS คาด 4.9181\nGE GE Aerospace | EPS คาด 2.0913\nABT 
- Abbott Laboratories | EPS คาด 1.6538\nFCX Freeport-McMoRan | EPS 
- คาด 1.0053\nTFC Truist Financial | EPS คาด 1.2342\nCSX CSX C
- orporation | EPS คาด 0.5256\nISRG Intuitive Surgical | EPS คา
- ด 3.0076\nHBAN Huntington Bancshares | EPS คาด 0.4056\nKEY KeyCo
- rp | EPS คาด 0.5062\nMKC McCormick & Company | EPS คาด 0.794
- 5\n
+ One | EPS คาด 4.921\nGE GE Aerospace | EPS คาด 2.0913\nABT A
+ bbott Laboratories | EPS คาด 1.6551\nFCX Freeport-McMoRan | EPS 
+ คาด 0.9868\nTFC Truist Financial | EPS คาด 1.2351\nKMI Kinde
+ r Morgan | EPS คาด 0.3787\nCSX CSX Corporation | EPS คาด 0.5
+ 278\nISRG Intuitive Surgical | EPS คาด 3.011\nHBAN Huntington Banc
+ shares | EPS คาด 0.4065\nKEY KeyCorp | EPS คาด 0.5066\nMKC M
+ cCormick & Company | EPS คาด 0.7931\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-21@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 TRANSP:TRANSPARENT
-SUMMARY:🟢 งบ S&P 500 (2 บ.): SLB\, NTRS
+SUMMARY:🟢 งบ S&P 500 (3 บ.): SLB\, NTRS\, PLD
 DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  ขนาดกลาง ผลกระทบเฉพาะตัว\n
  บริษัทใน S&P 500 ที่ประกาศงบวั
- นนี้ 2 ราย (เรียงตามรายได้ค
+ นนี้ 3 ราย (เรียงตามรายได้ค
  าด)\n\n— หลังตลาดปิด (AMC) —\nSLB Schlumbe
- rger | EPS คาด 0.7533\nNTRS Northern Trust | EPS คาด 3.1339\
- n
+ rger | EPS คาด 0.7447\nNTRS Northern Trust | EPS คาด 3.1237\
+ nPLD Prologis | EPS คาด 0.7642\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sp500-daily:2027-01-22@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -405,11 +416,38 @@ DESCRIPTION:ผลกระทบ: 🟢 ต่ำ — บริษัท
  บริษัทใน S&P 500 ที่ประกาศงบวั
  นนี้ 1 ราย (เรียงตามรายได้ค
  าด)\n\n— หลังตลาดปิด (AMC) —\nRF Regions F
- inancial Corporation | EPS คาด 0.714\n
+ inancial Corporation | EPS คาด 0.7135\n
+END:VEVENT
+BEGIN:VEVENT
+UID:sp500-daily:2027-01-25@us-stock-calendar
+DTSTAMP:20261222T040421Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:🟡 งบ S&P 500 (21 บ.): SYY\, HCA\, NOC\, NUE\, PCAR\, NEE
+DESCRIPTION:ผลกระทบ: 🟡 กลาง — วันงบ
+ กระจุก หลายกลุ่มอุตสาหกร
+ รม\nบริษัทใน S&P 500 ที่ประกาศง
+ บวันนี้ 21 ราย (เรียงตามรายไ
+ ด้คาด)\n\n— หลังตลาดปิด (AMC) —\nHCA
+  HCA Healthcare | EPS คาด 8.277\nNOC Northrop Grumman | EPS คา
+ ด 8.0238\nNUE Nucor | EPS คาด 6.4742\nPCAR Paccar | EPS คา
+ ด 1.7166\nNEE NextEra Energy | EPS คาด 0.5583\nUNP Union Pacific
+  Corporation | EPS คาด 3.3658\nKMB Kimberly-Clark | EPS คาด 
+ 1.5655\nTT Trane Technologies | EPS คาด 3.5907\nSYF Synchrony Fina
+ ncial | EPS คาด 1.9699\nPPG PPG Industries | EPS คาด 1.6997\
+ nWRB W. R. Berkley Corporation | EPS คาด 1.2121\nPKG Packaging Cor
+ poration of America | EPS คาด 2.8423\nROP Roper Technologies | EPS
+  คาด 6.0256\nBRO Brown & Brown | EPS คาด 0.899\nIVZ Invesco 
+ | EPS คาด 0.7667\nBXP BXP\, Inc. | EPS คาด 0.5757\nARE Alexa
+ ndria Real Estate Equities | EPS คาด -0.1195\n\n— ไม่ร
+ ะบุเวลา —\nSYY Sysco | EPS คาด 1.0693\nSTX Seagate
+  Technology | EPS คาด 9.3697\nFFIV F5\, Inc. | EPS คาด 4.409
+ 5\nJKHY Jack Henry & Associates | EPS คาด 1.8238\n
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc:2027-01-27@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270127T190000Z
 DTEND:20270127T200000Z
 TRANSP:TRANSPARENT
@@ -428,7 +466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc:2027-03-17@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270317T180000Z
 DTEND:20270317T190000Z
 TRANSP:TRANSPARENT
@@ -448,30 +486,10 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:macro:cpi:2026-12-10@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART:20261210T133000Z
-DTEND:20261210T140000Z
-TRANSP:TRANSPARENT
-SUMMARY:🔴 CPI เงินเฟ้อ (Nov 2026)
-DESCRIPTION:ผลกระทบ: 🔴 สูง\nดัชนีรา
- คาผู้บริโภค ตัวชี้วัดเงิ
- นเฟ้อหลักที่ Fed ใช้ตัดสินด
- อกเบี้ย ออกสูงกว่าคาด = กด
- ดันหุ้น/หนุน yield\nงวดข้อมูล: N
- ov 2026 | ประกาศโดย BLS เวลา 08:30 ET
-URL:https://www.bls.gov/cpi/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🔴 CPI เงินเฟ้อ (Nov 2026)
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:macro:update:cpi:2026-12-10@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTAMP:20261222T040421Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:⚠️ เพิ่มวันประกาศ CPI เงิ
  นเฟ้อ ปีถัดไปใน macro_events.py
@@ -484,9 +502,9 @@ URL:https://www.bls.gov/cpi/
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:update:nfp:2026-12-04@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTAMP:20261222T040421Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:⚠️ เพิ่มวันประกาศ Non-farm Payrol
  ls / อัตราว่างงาน ปีถัดไปใน ma
@@ -500,7 +518,7 @@ URL:https://www.bls.gov/ces/
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:pce:2026-12-23@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
 TRANSP:TRANSPARENT
@@ -523,7 +541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:update:pce:2026-12-23@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
@@ -541,7 +559,7 @@ URL:https://www.bea.gov/data/personal-consumption-expenditures-price-inde
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:gdp:2026-12-23@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
 TRANSP:TRANSPARENT
@@ -556,7 +574,7 @@ URL:https://www.bea.gov/data/gdp/gross-domestic-product
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:update:gdp:2026-12-23@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
@@ -571,7 +589,7 @@ URL:https://www.bea.gov/data/gdp/gross-domestic-product
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:ppi:2026-12-15@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261215T133000Z
 DTEND:20261215T140000Z
 TRANSP:TRANSPARENT
@@ -585,7 +603,7 @@ URL:https://www.bls.gov/ppi/
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:update:ppi:2026-12-15@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -600,7 +618,7 @@ URL:https://www.bls.gov/ppi/
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:retail:2026-12-16@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261216T133000Z
 DTEND:20261216T140000Z
 TRANSP:TRANSPARENT
@@ -614,7 +632,7 @@ URL:https://www.census.gov/retail/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:update:retail:2026-12-16@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -630,9 +648,9 @@ URL:https://www.census.gov/retail/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:update:jolts:2026-12-01@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTAMP:20261222T040421Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:⚠️ เพิ่มวันประกาศ JOLTS ตำแ
  หน่งงานว่าง ปีถัดไปใน macro_even
@@ -646,9 +664,9 @@ URL:https://www.bls.gov/jlt/
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:update:eci:2026-10-30@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTAMP:20261222T040421Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:⚠️ เพิ่มวันประกาศ ECI ต้น
  ทุนค่าจ้าง ปีถัดไปใน macro_events.
@@ -662,7 +680,7 @@ URL:https://www.bls.gov/eci/
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:ism-mfg:2027-01-04@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270104T150000Z
 DTEND:20270104T153000Z
 TRANSP:TRANSPARENT
@@ -678,7 +696,7 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/i
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:ism-svc:2027-01-06@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270106T150000Z
 DTEND:20270106T153000Z
 TRANSP:TRANSPARENT
@@ -694,7 +712,7 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/i
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:ism-mfg:2027-02-01@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270201T150000Z
 DTEND:20270201T153000Z
 TRANSP:TRANSPARENT
@@ -710,7 +728,7 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/i
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:ism-svc:2027-02-03@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270203T150000Z
 DTEND:20270203T153000Z
 TRANSP:TRANSPARENT
@@ -725,23 +743,8 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/i
  sm-report-on-business/
 END:VEVENT
 BEGIN:VEVENT
-UID:macro:claims:2026-12-10@us-stock-calendar
-DTSTAMP:20261221T022926Z
-DTSTART:20261210T133000Z
-DTEND:20261210T134500Z
-TRANSP:TRANSPARENT
-SUMMARY:🟢 Jobless Claims รายสัปดาห์
-DESCRIPTION:ผลกระทบ: 🟢 ต่ำ\nจำนวนผู
- ้ขอรับสวัสดิการว่างงานคร
- ั้งแรก (รายสัปดาห์)\nปกติผล
- กระทบต่ำ เว้นแต่ตัวเลขพุ
- ่งผิดปกติ (สัญญาณตลาดแรงง
- านอ่อนตัว)
-URL:https://www.dol.gov/ui/data.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:macro:claims:2026-12-17@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261217T133000Z
 DTEND:20261217T134500Z
 TRANSP:TRANSPARENT
@@ -756,7 +759,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2026-12-24@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261224T133000Z
 DTEND:20261224T134500Z
 TRANSP:TRANSPARENT
@@ -771,7 +774,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2026-12-31@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261231T133000Z
 DTEND:20261231T134500Z
 TRANSP:TRANSPARENT
@@ -786,7 +789,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2027-01-07@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270107T133000Z
 DTEND:20270107T134500Z
 TRANSP:TRANSPARENT
@@ -801,7 +804,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2027-01-14@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270114T133000Z
 DTEND:20270114T134500Z
 TRANSP:TRANSPARENT
@@ -816,7 +819,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2027-01-21@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270121T133000Z
 DTEND:20270121T134500Z
 TRANSP:TRANSPARENT
@@ -831,7 +834,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2027-01-28@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270128T133000Z
 DTEND:20270128T134500Z
 TRANSP:TRANSPARENT
@@ -846,7 +849,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2027-02-04@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270204T133000Z
 DTEND:20270204T134500Z
 TRANSP:TRANSPARENT
@@ -861,7 +864,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2027-02-11@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270211T133000Z
 DTEND:20270211T134500Z
 TRANSP:TRANSPARENT
@@ -876,7 +879,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:claims:2027-02-18@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270218T133000Z
 DTEND:20270218T134500Z
 TRANSP:TRANSPARENT
@@ -891,7 +894,7 @@ URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:fomc-minutes:2026-12-30@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20261230T190000Z
 DTEND:20261230T193000Z
 TRANSP:TRANSPARENT
@@ -905,7 +908,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:fomc-minutes:2027-02-17@us-stock-calendar
-DTSTAMP:20261221T022926Z
+DTSTAMP:20261222T040421Z
 DTSTART:20270217T190000Z
 DTEND:20270217T193000Z
 TRANSP:TRANSPARENT
